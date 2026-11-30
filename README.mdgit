@@ -1,0 +1,1 @@
+"# lifelink"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/sreerag1094-cmyk/lifelink.gitgit push -u origin main
