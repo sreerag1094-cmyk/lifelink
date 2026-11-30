@@ -53,6 +53,10 @@ app.use(
 
 app.use(express.json())
 
+app.get("/",(req,res)=>[
+  res.json("hello world")
+])
+
 // Health check endpoint
 app.get('/api/health', (_req, res) => res.json({ ok: true, status: 'healthy', timestamp: new Date() }))
 
