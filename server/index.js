@@ -31,9 +31,7 @@ const clientUrls = (process.env.CLIENT_URL || '')
   .filter(Boolean)
 
 const allowedOrigins = [
-  ...clientUrls,'https://blood-donor-mern-f9im.vercel.app/',
-  'http://localhost:5173'
-  
+  'https://lifelinkfrontend.vercel.app/'
 ]
 
 app.use(
